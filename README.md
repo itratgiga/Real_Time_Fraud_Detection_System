@@ -38,3 +38,8 @@ Creditcard Fraud Detection/
 │   └── app.py
 ├── outputs/
 ├── charts/
+
+##Author
+Itrat zehra Giga
+
+Internship Project —  Real-Time Credit Card Fraud Detection System
